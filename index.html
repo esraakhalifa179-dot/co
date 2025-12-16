@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cairo University</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+<section class="header">
+<nav>
+    <a href="index.html"><img src="Cairo University.png"></a>
+    <div class="nav-links" id="navlinks">
+        <i class="fa fa-times" onclick="hidemenu()"></i>
+        <ul>
+            <li><a href="">home</a></li>
+            <li><a href="">about</a></li>
+            <li><a href="">course</a></li>
+            <li><a href="">blog</a></li>
+            <li><a href="">contact</a></li>
+        </ul>
+    </div>
+    <i class="fa fa-bars" onclick="showmenu()"></i>
+</nav>
+
+<div class="text-box">
+    <h1>Cairo University</h1>
+    <p>Welcome to Cairo University, a prestigious institution dedicated to excellence in education, research,<br> and community service. Join us in shaping the future through knowledge and innovation.</p>
+    <a href="" class="hero-btn">visit us to know more</a>
+</div>
+
+</section>
+
+<!----course-------->
+
+<section class="course">
+<h1>course we offer</h1>
+<p>We provide a wide range of courses to help students learn and grow.</p>
+
+
+<div class="row">
+    <div class="course-col">
+        <h3>inermediate</h3>
+        <p>This stage focuses on the basics of computing, programming, and software development.</p>
+    </div>
+    <div class="course-col">
+        <h3>degree</h3>
+        <p>Students study the main concepts of business, management, and entrepreneurship.</p>
+    </div>
+    <div class="course-col">
+        <h3>post graduation</h3>
+        <p>This level covers scientific principles, natural phenomena, and research methods.</p>
+    </div>
+</div>
+
+
+
+
+</section>
+
+<!----campus-------->
+
+<section class="campus">
+<h1>our global campus</h1>
+<p>This campus supports learning and academic development across different fields.</p>
+
+<div class="row">
+    <div class="campus-col">
+        <img src="class.jpeg">
+        <div class="layer">
+            <h3>Modern Classrooms</h3>
+        </div>
+    </div>
+<div class="campus-col">
+        <img src="class.jpg">
+        <div class="layer">
+            <h3>Learning Hub</h3>
+        </div>
+    </div>
+    <div class="campus-col">
+        <img src="crooss.jpeg">
+        <div class="layer">
+            <h3>University Plaza</h3>
+        </div>
+</section>
+
+<!----facilities-------->
+
+<section class="facilities">
+<h1>our facilities</h1>
+<p>We offer a variety of facilities to enhance the student experience.</p>
+
+
+
+
+
+<div class="row">
+    <div class="facilities-col">
+        <img src="pexels-rickyrecap-1907785.jpg">
+        <h3>world class library</h3>
+        <p>Our library offers a vast collection of resources to support your academic journey.</p>
+    </div>
+    <div class="facilities-col">
+        <img src="ai-generated-8736973_1280.jpg">
+        <h3>cafeteria</h3>
+        <p>Enjoy a variety of delicious meals and snacks in our modern cafeteria.</p>
+    </div>
+    <div class="facilities-col">
+        <img src="iran-84373_1280.jpg">
+        <h3>sports complex</h3>
+        <p>Stay active and healthy with our state-of-the-art sports facilities.</p>
+    </div>
+</div>
+
+
+
+</section>
+
+<!----testimonials-------->
+
+<section class="testimonials">
+<h1>what our students say</h1>
+<p>Hear from our students about their experiences at Cairo University.</p>
+
+<div class="row">
+    <div class="testimonials-col">
+        <img src="walad.jpeg">
+        <div>
+            <p>"Cairo University has provided me with an excellent education and a supportive community."</p>
+            <h3>Ali Hassan</h3>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star-half-o"></i>
+        </div>
+    </div>
+    <div class="testimonials-col">
+        <img src="bant.jpeg">
+        <div>
+            <p>"The faculty and resources at Cairo University have helped me achieve my academic goals."</p>
+            <h3>Sarah Ahmed</h3>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+            <i class="fa fa-star"></i>
+        </div>
+    </div>
+</div>
+
+
+</section>
+
+<!-----call to action-------->
+
+<section class="cta">
+<h1>Explore our academic programs,<br>available to students worldwide.</h1>
+<a href="" class="hero-btn">Get in Touch</a>
+
+</section>
+
+
+<!-----footer-------->
+
+<section class="footer">
+<h4>About Us</h4>
+<p>Cairo University is committed to providing quality education and fostering research and innovation.</p>
+<div class="icons">
+    <i class="fa fa-facebook"></i>
+    <i class="fa fa-twitter"></i>
+    <i class="fa fa-instagram"></i>
+    <i class="fa fa-linkedin"></i>
+</div>
+    <p>Made with  <i class="fa fa-heart-o"></i> </p>
+
+
+
+
+
+</section>
+
+
+
+
+
+<!------javascript for toggle menu------->
+<script>
+
+var navlinks=document.getElementById("navlinks");
+
+function showmenu(){
+    navlinks.style.right="0";
+}
+function hidemenu(){
+    navlinks.style.right="-200px";
+}
+
+
+</script>
+
+</body>
+</html>
